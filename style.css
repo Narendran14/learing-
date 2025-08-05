@@ -1,0 +1,22 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.background {
+    background-color: darkgreen;
+}
+
+#myId {
+    background-color: blueviolet;
+}
+.sectiontag{
+    display: flex;
+}
+.formtag{
+    margin: 20px;
+    width: 50%;
+}
+.tabletag{
+    margin: 20px;
+}
